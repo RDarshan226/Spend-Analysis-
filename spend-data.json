@@ -1,80 +1,59 @@
 {
-  "version": 1,
-  "updatedAt": "2026-10-16T15:44:44.986Z",
+  "version": 2,
+  "updatedAt": "2026-12-10T12:48:00.050Z",
   "cards": [
+    {
+      "id": "travelone",
+      "name": "HSBC TravelOne",
+      "role": "Primary",
+      "fee": 5899,
+      "annualFee": 4999,
+      "gst": 18,
+      "notes": "Annual fee ₹4,999 + 18% GST. Fee waiver above ₹8,00,000 annual spend. Earns 2 points/₹100 base and 4 points/₹100 on eligible travel spend. 10,000 bonus points at ₹12,00,000 net eligible annual spend. TravelOne milestone excludes utilities, insurance, jewellery, education, government payments, taxes and real estate; reward exclusions and net eligible spend should be checked against issuer MCC rules.",
+      "rules": {
+        "basePointsPer100": 2,
+        "travelPointsPer100": 4,
+        "annualFeeWaiverSpend": 800000,
+        "milestoneSpend": 1200000,
+        "milestonePoints": 10000,
+        "rewardExcluded": [
+          "Utilities",
+          "Insurance",
+          "Jewellery",
+          "Education",
+          "Government & taxes",
+          "Fuel",
+          "Real estate"
+        ]
+      }
+    },
     {
       "id": "regalia",
       "name": "HDFC Regalia Gold",
       "role": "Primary",
       "fee": 2950,
-      "limit": null,
       "annualFee": 2500,
       "gst": 18,
-      "notes": "Base earn: 5 Reward Points (RP) per ₹200 (~2.5% points-back by point count; rupee value depends on redemption). 5X partner brands earn 25 RP/₹200 at eligible partners including Myntra, Nykaa, Marks & Spencer and Reliance Digital, capped at 5,000 RP/month. SmartBuy: 5X on flights and gift vouchers; 10X on hotels; combined accelerated SmartBuy cap 4,000 RP/month and 2,000 RP/day. Milestones: ₹4L fee waiver; ₹5L ₹5,000 SmartBuy flight voucher; ₹7.5L additional ₹5,000 SmartBuy flight voucher. Target ₹1.5L each quarter for ₹1,500 retail voucher. Lounge: ₹60,000 spend in current calendar quarter.",
+      "notes": "Annual fee ₹2,500 + GST. ₹4L fee waiver; ₹5L ₹5,000 flight voucher; ₹7.5L additional ₹5,000 flight voucher; ₹1.5L calendar-quarter spend for ₹1,500 retail voucher. Base 5 RP/₹200; 5X partners 25 RP/₹200; SmartBuy flights/vouchers 25 RP/₹200; hotels 50 RP/₹200. Point value depends on redemption.",
       "rules": {
-        "milestoneExcluded": [
-          "Government & taxes",
-          "Fuel",
-          "Rent",
-          "Wallet loads",
-          "Education fees",
-          "EMI",
-          "Insurance",
-          "Utilities"
-        ],
-        "monthlyCaps": [
+        "feeWaiverSpend": 400000,
+        "quarterlyMilestoneSpend": 150000,
+        "quarterlyVoucher": 1500,
+        "annualMilestones": [
           {
-            "name": "SmartBuy accelerated",
-            "cap": 4000,
-            "spend": "₹30,000–₹60,000 depending on 5X/10X",
-            "notes": "2,000 points/day cap; 4,000 points/month cap"
+            "spend": 500000,
+            "voucher": 5000
           },
           {
-            "name": "5X brand partners",
-            "cap": 5000,
-            "spend": "₹37,500/month at eligible partners"
-          },
-          {
-            "name": "Groceries",
-            "cap": 2000,
-            "spend": "₹75,000/month"
-          },
-          {
-            "name": "Insurance",
-            "cap": 2000,
-            "spend": "₹75,000/month; excluded from milestones"
-          },
-          {
-            "name": "Overall statement cycle",
-            "cap": 50000,
-            "spend": "₹18.75L pure base retail spend"
-          }
-        ],
-        "pointValues": [
-          {
-            "name": "Cashback / statement credit",
-            "value": 0.2
-          },
-          {
-            "name": "SmartBuy flights/hotels",
-            "value": 0.5
-          },
-          {
-            "name": "Product catalogue",
-            "value": 0.65
-          },
-          {
-            "name": "Transfer partners",
-            "value": 1.4
+            "spend": 750000,
+            "voucher": 5000
           }
         ],
         "baseRate": {
           "points": 5,
-          "perSpend": 200,
-          "label": "5 RP per ₹200"
+          "perSpend": 200
         },
         "brandPartnerRate": {
-          "multiplier": 5,
           "pointsPer200": 25,
           "monthlyCap": 5000,
           "brands": [
@@ -86,16 +65,27 @@
         },
         "smartBuy": {
           "flightsAndGiftVouchers": {
-            "multiplier": 5,
             "pointsPer200": 25
           },
           "hotels": {
-            "multiplier": 10,
             "pointsPer200": 50
           },
           "monthlyCap": 4000,
           "dailyCap": 2000
-        }
+        },
+        "rewardExcluded": [
+          "Utilities",
+          "Insurance",
+          "Education",
+          "Government & taxes"
+        ],
+        "milestoneExcluded": [
+          "Government & taxes",
+          "Rent",
+          "Wallet loads",
+          "Education",
+          "EMI"
+        ]
       }
     },
     {
@@ -105,8 +95,9 @@
       "fee": 1178.82,
       "annualFee": 999,
       "gst": 18,
-      "notes": "10% cashback on eligible food delivery, grocery, dining, utilities and apparel. ₹1,200 combined monthly cap; target ₹12,000 eligible spend/month.",
+      "notes": "Annual fee ₹999 + GST. Fee waiver above ₹2,00,000 annual spend. 10% cashback on eligible food delivery, groceries, dining, utilities and apparel; ₹1,200 combined monthly cap. Amazon, Flipkart and Myntra earn 1.5% instead of 10% as supplied.",
       "rules": {
+        "annualFeeWaiverSpend": 200000,
         "monthlyCap": 1200,
         "rate": 10,
         "eligible": [
@@ -117,23 +108,27 @@
           "Apparel"
         ],
         "excluded": [
-          "Amazon",
-          "Flipkart",
-          "Myntra",
-          "Rent",
           "Insurance",
+          "Education",
+          "Government & taxes",
+          "Tolls / FASTag",
+          "International",
+          "Rent",
           "Wallet loads",
           "Credit-card repayments",
-          "Tolls",
-          "Education",
-          "Government",
-          "Wholesale/B2B",
+          "Wholesale / B2B",
           "Charity",
-          "International",
-          "Hospitals/healthcare",
-          "Local public transport",
+          "Healthcare",
           "Fuel"
-        ]
+        ],
+        "merchantReducedRate": {
+          "merchants": [
+            "Amazon",
+            "Flipkart",
+            "Myntra"
+          ],
+          "rate": 1.5
+        }
       }
     },
     {
@@ -143,8 +138,9 @@
       "fee": 1178.82,
       "annualFee": 999,
       "gst": 18,
-      "notes": "5% eligible online, capped ₹2,000/statement cycle at ₹40,000 spend; 1% eligible offline, capped ₹2,000 at ₹2,00,000 spend. Combined cap ₹4,000/cycle.",
+      "notes": "Annual fee ₹999 + GST. Fee waiver at ₹2,00,000 annual spend. 5% eligible online cashback capped ₹2,000 per statement cycle; 1% eligible offline cashback capped ₹2,000 per statement cycle; combined cap ₹4,000.",
       "rules": {
+        "annualFeeWaiverSpend": 200000,
         "onlineRate": 5,
         "onlineCap": 2000,
         "onlineSpendCap": 40000,
@@ -159,34 +155,21 @@
           "Wallet loads",
           "Education",
           "Fuel",
-          "Tolls/FASTag",
-          "Direct IRCTC/railways",
+          "Tolls / FASTag",
+          "Railways / IRCTC",
           "Jewellery",
-          "EMI/Flexipay",
+          "EMI",
           "Cash withdrawals",
-          "Digital gaming/software"
+          "Gaming / software"
         ]
-      }
-    },
-    {
-      "id": "kotak",
-      "name": "Kotak 811 Super",
-      "role": "Secondary",
-      "fee": 499,
-      "annualFee": 499,
-      "gst": 0,
-      "notes": "Requires a single ₹10,000 deposit each month. 5% reward on online and offline spend, ₹100 per-transaction cap, ₹500 monthly cap; ₹2,000 per transaction reaches ₹100 cap and ₹10,000 monthly spend reaches cap.",
-      "rules": {
-        "rate": 5,
-        "perTxnCap": 100,
-        "monthlyCap": 500,
-        "monthlySpendTarget": 10000,
-        "condition": "Single deposit of ₹10,000/month"
       }
     }
   ],
   "transactions": [],
   "cardData": {
+    "travelone": {
+      "annual": 0
+    },
     "regalia": {
       "annual": 0,
       "quarterly": {}
@@ -196,10 +179,7 @@
     },
     "sbi": {
       "cycle": {}
-    },
-    "kotak": {
-      "monthly": {}
     }
   },
-  "notes": "Transactions added in ChatGPT should be appended here; PWA polls this public JSON for updates. Rewards are estimates from user-provided terms."
+  "notes": "ChatGPT should append shared purchase transactions here. The PWA polls this public JSON. Rewards are estimates based on user-supplied card terms. Do not add private transaction records without user approval because this JSON repository is public."
 }
